@@ -55,7 +55,7 @@ done = True
 soldier = Player(50, 450, 500, 500)
 
 def  DrawInGameLoop():
-        screen.blit(bg_image, (0,0))
+        screen.blit(soldier.bg_image, (0,0))
         # pygame.draw.rect(screen, "black", (x, y, width, height), 0)
         clock.tick(25)
         global walkCount, left, right
