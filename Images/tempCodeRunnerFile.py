@@ -1,0 +1,2 @@
+
+            # soldier.right = False
